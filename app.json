@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Pizza Order App",
+    "slug": "pizza-order-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}

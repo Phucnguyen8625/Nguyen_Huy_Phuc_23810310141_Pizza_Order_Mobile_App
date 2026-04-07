@@ -1,0 +1,6 @@
+[
+  { "id": "cat_pizza", "name": "Pizza" },
+  { "id": "cat_pasta", "name": "Pasta" },
+  { "id": "cat_drinks", "name": "Drinks" },
+  { "id": "cat_burgers", "name": "Burgers" }
+]
